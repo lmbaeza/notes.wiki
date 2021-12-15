@@ -1,6 +1,4 @@
-# SQL
-
-## PostgreSQL
+# PostgreSQL
 
 #### Agregar y eliminar Indices
 
