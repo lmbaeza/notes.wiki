@@ -1,6 +1,5 @@
 # IBM MQ 9.*
 
-
 ### Abrir entorno de ejecucion de comandos
 
 `QMGR` Nombre de la Queue Manager
@@ -24,7 +23,7 @@ DEFINE QLOCAL(QUEUE.REQ) REPLACE
 setmqaut -m IBM_MQ1 -n SYSTEM.BROKER.AGGR.CONTROL -t queue -p app +all
 ```
 
-# Api Rest de IBM MQ
+## Api Rest de IBM MQ
 
 ### Crear un mensaje en una Cola
 
@@ -46,7 +45,7 @@ curl -i -k https://localhost:9443/ibmmq/rest/v1/messaging/qmgr/<QMGR>/queue/<QUE
 curl -i -k https://localhost:9443/ibmmq/rest/v1/messaging/qmgr/<QMGR>/queue/<QUEUE_NAME>/message -X DELETE -u app:pass -H "ibm-mq-rest-csrf-token: blank"
 ```
 
-# MQ en Openshift
+## IBM MQ en Openshift
 
 ### Crear un contenedor de MQ en Openshift
 
