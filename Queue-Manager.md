@@ -52,3 +52,6 @@ curl -i -k https://localhost:9443/ibmmq/rest/v1/messaging/qmgr/<QMGR>/queue/<QUE
 ```shell
 oc new-app --env LICENSE=accept --env MQ_QMGR_NAME=QMGR --env MQ_ADMIN_PASSWORD=passw0rd --env MQ_APP_PASSWORD=pass --docker-image ibmcom/mq:latest --name ibm-mq 
 ```
+
+## Referencias
+[MQ usando Docker](https://github.com/ibm-messaging/mq-container/blob/7f85fcf7db2749bfeb314e93cef83f0c506c4812/docs/usage.md)
