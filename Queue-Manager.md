@@ -53,11 +53,18 @@ curl -i -k https://localhost:9443/ibmmq/rest/v1/messaging/qmgr/<QMGR>/queue/<QUE
 oc new-app --env LICENSE=accept --env MQ_QMGR_NAME=QMGR --env MQ_ADMIN_PASSWORD=passw0rd --env MQ_APP_PASSWORD=pass --docker-image ibmcom/mq:latest --name ibm-mq 
 ```
 
-## MQ usando Docker
+### MQ usando Docker
 ```Dockerfile
 FROM ibmcom/mq
 USER 1001
 COPY 20-config.mqsc /etc/mqm/
+```
+
+Aquí esta un ejemplo correspondiente al script `20-config.mqsc` para crear dos colas locales
+
+```mqsc
+DEFINE QLOCAL(MY.QUEUE.1) REPLACE
+DEFINE QLOCAL(MY.QUEUE.2) REPLACE
 ```
 
 ## Referencias
